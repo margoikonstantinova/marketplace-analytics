@@ -4,9 +4,6 @@ data/*.csv
 # Выгрузки для заказчика
 exported_csv/
 
-# Черновики и заметки - не публикуем до разбора
-docs/draft-notes.md
-
 # Python
 __pycache__/
 *.pyc
