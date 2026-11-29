@@ -5,7 +5,7 @@ WITH ord AS
           o.buyer_id,
           o.total_amount
    FROM marketplace.orders o
-   WHERE o.order_date BETWEEN '01-06-2024' AND '31-05-2025'),
+   WHERE o.order_date >= '2024-06-01' AND o.order_date < '2025-06-01'),
      usr AS
   (SELECT u.user_id,
           u.name,
@@ -14,7 +14,7 @@ WITH ord AS
           u.user_type,
           u.is_active
    FROM marketplace.users u
-   WHERE u.registration_date <= '31-05-2025'),
+   WHERE u.registration_date < '2025-06-01'),
      cte AS
   (SELECT u.user_id,
           u.name,
