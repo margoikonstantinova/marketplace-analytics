@@ -1,0 +1,21 @@
+# Данные базы в репозиторий не выкладываются (описание схемы - в data/README.md)
+data/*.csv
+
+# Выгрузки для заказчика
+exported_csv/
+
+# Черновики и заметки - не публикуем до разбора
+docs/draft-notes.md
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Виртуальные окружения
+.venv/
+venv/
+
+# Служебные файлы ОС
+.DS_Store
+Thumbs.db
